@@ -20,6 +20,10 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <script>
+      window.amplitude = { Identify: function(){ this.set = function(k,v){ console.log('amp set', k, v); }; }, identify: function(i){ console.log('amp identify', i); } };
+      window.gtag = function(){ console.log('gtag', arguments); };
+    </script>
     <script type="text/javascript">
     // Duration in milliseconds to wait while the Kameleoon application file is loaded
     var kameleoonLoadingTimeout = 750;
